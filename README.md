@@ -17,6 +17,8 @@ mic.onFrame = vad.push; // Float32Array frames, floats in [-1, 1]
 
 `model` is any `(Float32Array) => probability | Promise<probability>` — leave it out for pure energy detection. Frames are queued in order, model errors fail open (ambiguous counts as speech) and go to `onError`.
 
+With Silero VAD v5 (onnxruntime, 512-sample frames at 16 kHz) the `model` is ~6 lines: see [`examples/silero.js`](examples/silero.js).
+
 ### React
 
 ```jsx
