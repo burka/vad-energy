@@ -1,0 +1,8 @@
+{
+  "testRunner": "command",
+  "commandRunner": { "command": "node --test" },
+  "mutate": ["src/**/*.js"],
+  "reporters": ["clear-text"],
+  "coverageAnalysis": "off",
+  "thresholds": { "high": 100, "low": 95, "break": 95 }
+}

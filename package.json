@@ -1,0 +1,57 @@
+{
+  "name": "vad-energy",
+  "version": "0.1.0",
+  "description": "Minimal adaptive energy gate for VAD: cheap dBFS zoning that tells you when to run the expensive model.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "types",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "mutate": "stryker run",
+    "types": "tsc -p tsconfig.types.json",
+    "prepublishOnly": "npm test && npm run types"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@stryker-mutator/core": "^10.1.1",
+    "typescript": "^7.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/burka/vad-energy.git"
+  },
+  "keywords": [
+    "vad",
+    "voice-activity-detection",
+    "silero",
+    "audio",
+    "energy",
+    "speech"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "sideEffects": false,
+  "types": "./types/index.d.ts",
+  "author": "burka (https://github.com/burka)",
+  "homepage": "https://github.com/burka/vad-energy#readme",
+  "bugs": {
+    "url": "https://github.com/burka/vad-energy/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
