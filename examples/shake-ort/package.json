@@ -1,0 +1,15 @@
+{
+  "name": "vad-energy-example-shake-ort",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "model": "curl -sSfL -o silero_vad.onnx https://raw.githubusercontent.com/snakers4/silero-vad/v5.1.2/src/silero_vad/data/silero_vad.onnx",
+    "shake": "wasmshake auto --wasm=node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.wasm --run=train.mjs --check=unseen.mjs --out=dist --host-table-calls"
+  },
+  "dependencies": {
+    "onnxruntime-web": "1.31.1"
+  },
+  "devDependencies": {
+    "wasmshake": "0.10.3"
+  }
+}
